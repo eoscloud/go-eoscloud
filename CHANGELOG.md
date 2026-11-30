@@ -1,3 +1,25 @@
+# [0.8.1](https://github.com/eoscloud/go-eoscloud/compare/v0.8.0...v0.8.1) - 2026-11-30
+
+### 🐛 Bug Fixes
+
+- _(compute)_ Remove not propagated fields (#34) [_(1995ba96)_](https://github.com/eoscloud/go-eoscloud/commit/1995ba96f321214e030dbc9bb0e36d5b12d0e2eb)
+
+### 🧹 Chore
+
+- _(deps)_ update rgonnella/releasaurus docker tag to v1.4.1 (#41) [_(2d7ebdb2)_](https://github.com/eoscloud/go-eoscloud/commit/2d7ebdb2ef8aae61b91b3fed522182a35d2b7745)
+
+- _(deps)_ update actions/setup-go action to v7.1.0 (#39) [_(5474cbfe)_](https://github.com/eoscloud/go-eoscloud/commit/5474cbfec99c2e42ddc2fc6f6207939215dc25e0)
+
+- _(deps)_ update actions/create-github-app-token action to v3.4.0 (#36) [_(8ffc6e5f)_](https://github.com/eoscloud/go-eoscloud/commit/8ffc6e5f93b055f47725de5b322f53fc9bc8e4fc)
+
+- _(deps)_ update amannn/action-semantic-pull-request action to v6.1.4 (#35) [_(a5caec78)_](https://github.com/eoscloud/go-eoscloud/commit/a5caec786b44888152faeca0f0db58ace4c92bad)
+
+- _(deps)_ update dependency golangci/golangci-lint to v2.15.0 (#40) [_(d0f9417b)_](https://github.com/eoscloud/go-eoscloud/commit/d0f9417b508bbd97ad1e0a2bc1144029bcd1f570)
+
+### ⏩ CI/CD
+
+- run releases in the release environment (#38) [_(e8804b66)_](https://github.com/eoscloud/go-eoscloud/commit/e8804b66882ae06af7c768ac10621a51f75060fa)
+
 # [0.8.0](https://github.com/eoscloud/go-eoscloud/compare/v0.7.0...v0.8.0) - 2026-11-18
 
 ### 🚀 Features
