@@ -1,3 +1,19 @@
+# [0.8.2](https://github.com/eoscloud/go-eoscloud/compare/v0.8.1...v0.8.2) - 2026-12-15
+
+### 🧹 Chore
+
+- _(deps)_ update module github.com/golang-jwt/jwt/v5 to v5.4.0 (#44) [_(61485fea)_](https://github.com/eoscloud/go-eoscloud/commit/61485fea1b519622bfdfe3e7c6f3c309c0350a9b)
+
+- _(deps)_ update dependency golangci/golangci-lint to v2.16.0 (#47) [_(3d4e65e6)_](https://github.com/eoscloud/go-eoscloud/commit/3d4e65e6d2484dafcda36b84e48f9045ca759fd4)
+
+- _(deps)_ update module github.com/coder/websocket to v1.8.16 (#45) [_(bf200f28)_](https://github.com/eoscloud/go-eoscloud/commit/bf200f28e642fb8e6ed2ea24bf0f03271fc75989)
+
+- _(deps)_ update module github.com/zalando/go-keyring to v0.2.9 (#48) [_(5632f2b7)_](https://github.com/eoscloud/go-eoscloud/commit/5632f2b77ba0e1aa9ef657bf2259fd419e2986a3)
+
+- _(deps)_ update rgonnella/releasaurus docker tag to v1.4.2 (#50) [_(c2233ed2)_](https://github.com/eoscloud/go-eoscloud/commit/c2233ed229c4f26b12c755b13b653aea7cc56aac)
+
+- _(deps)_ update go toolchain directive to v1.27.5 (#46) [_(d945d09c)_](https://github.com/eoscloud/go-eoscloud/commit/d945d09cf5d696a65c0bd5b4ef1c4973c696bc94)
+
 # [0.8.1](https://github.com/eoscloud/go-eoscloud/compare/v0.8.0...v0.8.1) - 2026-11-30
 
 ### 🐛 Bug Fixes
