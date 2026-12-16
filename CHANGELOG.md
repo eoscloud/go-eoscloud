@@ -1,3 +1,9 @@
+# [0.8.3](https://github.com/eoscloud/go-eoscloud/compare/v0.8.2...v0.8.3) - 2026-12-16
+
+### 🧹 Chore
+
+- _(deps)_ update module go.yaml.in/yaml/v3 to v4 (#51) [_(81f6ef8a)_](https://github.com/eoscloud/go-eoscloud/commit/81f6ef8a104839fc8f0ab2cccc0302ea73eec877)
+
 # [0.8.2](https://github.com/eoscloud/go-eoscloud/compare/v0.8.1...v0.8.2) - 2026-12-15
 
 ### 🧹 Chore
