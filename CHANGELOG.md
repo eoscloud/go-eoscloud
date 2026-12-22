@@ -1,3 +1,13 @@
+# [0.8.4](https://github.com/eoscloud/go-eoscloud/compare/v0.8.3...v0.8.4) - 2026-12-22
+
+### 🧹 Chore
+
+- _(deps)_ update module github.com/coder/websocket to v1.8.17 (#53) [_(b3019376)_](https://github.com/eoscloud/go-eoscloud/commit/b3019376e5c061eafc852a20cdaf227dc10079a4)
+
+- _(deps)_ update actions/create-github-app-token action to v3.5.0 (#54) [_(71b75e65)_](https://github.com/eoscloud/go-eoscloud/commit/71b75e65387adfee3a8ca699639a28510a38ebbd)
+
+- _(deps)_ update golangci/golangci-lint-action action to v10 (#55) [_(9b2beee0)_](https://github.com/eoscloud/go-eoscloud/commit/9b2beee01e71fb5145d87302b1fda9a0257200c2)
+
 # [0.8.3](https://github.com/eoscloud/go-eoscloud/compare/v0.8.2...v0.8.3) - 2026-12-16
 
 ### 🧹 Chore
